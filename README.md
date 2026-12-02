@@ -11,6 +11,42 @@ A Windows desktop application that brings together utilities for working with id
 - **Calculate measurements and tolerances:** takes a nominal measurement, upper and lower tolerances, and an actual measurement; calculates the permitted limits, indicates whether the actual measurement is within range, and draws a chart showing any out-of-tolerance difference.
 - **Clear forms:** clears input fields and results in the utility windows.
 
+## Demo
+
+### Measurement calculator
+
+<img src="https://github.com/danielzuibarra/ProjectUtilitiesForm/blob/master/DEMO/01-measure-out-of-tolerance.jpg" alt="measure-out-of-tolerance.jpg" width="480">
+
+*The actual measurement exceeds the upper limit.*
+
+<img src="https://github.com/danielzuibarra/ProjectUtilitiesForm/blob/master/DEMO/02-measure-in-tolerance.jpg" alt="measure-in-tolerance.jpg" width="480">
+
+*The actual measurement falls within the permitted range.*
+
+### Identifier tools
+
+<img src="https://github.com/danielzuibarra/ProjectUtilitiesForm/blob/master/DEMO/03-decrypt.jpg" alt="decrypt.jpg" width="480">
+
+*The decryption interface displays simulated results for multiple identifiers.*
+
+<img src="https://github.com/danielzuibarra/ProjectUtilitiesForm/blob/master/DEMO/04-encrypt.jpg" alt="encrypt.jpg" width="480">
+
+*The encryption interface displays simulated results for multiple numeric identifiers.*
+
+### Reports
+
+<img src="https://github.com/danielzuibarra/ProjectUtilitiesForm/blob/master/DEMO/05-reports-success-conn.jpg" alt="reports-success-conn.jpg" width="480">
+
+*The reports screen confirms a successful connection to the local SQLite database.*
+
+<img src="https://github.com/danielzuibarra/ProjectUtilitiesForm/blob/master/DEMO/06-listed-items.jpg" alt="listed-items.jpg" width="480">
+
+*Available NCP records and their order details are displayed in the report.*
+
+<img src="https://github.com/danielzuibarra/ProjectUtilitiesForm/blob/master/DEMO/07-export-items.jpg" alt="export-items.jpg" width="480">
+
+*The report results are exported to an Excel workbook.*
+
 ## Technologies
 
 - C# and .NET 9
