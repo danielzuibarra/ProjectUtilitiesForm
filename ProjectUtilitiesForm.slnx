@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ProjectUtilitiesForm/ProjectUtilitiesForm.csproj" />
+  <Project Path="Security/Security.csproj" />
+</Solution>
